@@ -1,0 +1,94 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+
+}
+
+body {
+    background-color: #8f8d8d;
+}
+
+
+.div__box {
+    width: 300px;
+    height: 50px;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.texto {
+    text-align: center;
+
+}
+
+.main {
+    display: inline-flexbox;
+    width: 100%;
+
+    
+}
+
+.caja {
+    width: 450px;
+    height:900px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 2rem;
+    display: inline-block;
+    transition: border-radius 1s;
+    
+} 
+
+.caja:hover {
+    border-radius: 100px;
+    cursor: pointer;
+    
+}
+
+.caja--1 {
+    background-image: url(DXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDXDDDDDDDDDDDDDDDDDDDDD.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.caja--2 {
+    background-image: url(DXDXDXDXDXDXDXDXDXDX.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.caja--3 {
+    background-image: url(ZZZZZ.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.caja--4 {
+    background-image: url(ELEGATEN.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.caja--5 {
+    background-image: url(XDXD.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.boton {
+    width: 100px;
+    height: 40px;
+    background: transparent;
+   border: 3px solid rgb(69, 63, 63);
+   border-radius: 100px;
+   cursor: pointer;
+}
+
